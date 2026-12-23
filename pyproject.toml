@@ -1,0 +1,19 @@
+[project]
+name = "silkroadnlp"
+version = "0.1.0"
+description = "Tajik–Farsi NLP research (SilkRoadNLP 2027)"
+readme = "README.md"
+authors = [
+    { name = "yifumu", email = "yifusworld@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+silkroadnlp = "silkroadnlp:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
