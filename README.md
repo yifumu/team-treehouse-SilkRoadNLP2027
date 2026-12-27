@@ -29,5 +29,5 @@ This repo houses all experiments by Team Treehouse for the Tajik-Farsi translite
 
 ```
 data/              # Tajik–Farsi datasets
-src/silkroadnlp/   # project package
+src/               # scripts (main.py, eval.py)
 ```

@@ -8,12 +8,15 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "torch>=2.16.0",
+    "torchmetrics>=1.9.0",
     "transformers>=5.27.1",
 ]
 
-[project.scripts]
-silkroadnlp = "silkroadnlp:main"
+[tool.uv]
+package = false
 
-[build-system]
-requires = ["uv_build>=0.9.7,<0.10.0"]
-build-backend = "uv_build"
+[dependency-groups]
+dev = [
+    "pip>=26.3.1",
+]
